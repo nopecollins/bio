@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iseraphell</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at center, #0a0a55, #000); /* fundo preto + azul escuro */
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.05); /* card transparente */
+      padding: 40px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.1);
+    }
+    .username {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 25px;
+      text-shadow: 0 0 8px #0ff; /* brilho azul */
+    }
+    .icons a {
+      margin: 0 12px;
+      font-size: 40px;
+      color: white;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .icons a:hover {
+      color: #0aa; /* azul escuro no hover */
+      text-shadow: 0 0 12px #0aa;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="username">iseraphell</div>
+    <div class="icons">
+      <a href="https://open.spotify.com/user/31iki4wunpqse6imkufwqt7j3k5a?si=Ux4GrUa6QgyHjN972PhpMQ" target="_blank"><i class="fab fa-spotify"></i></a>
+      <a href="https://www.tiktok.com/@nopecollins?_t=ZM-8zmpJRbWfMG&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://www.instagram.com/iseraphell?igsh=MXJrN28wZ2E0eG16Ng==" target="_blank"><i class="fab fa-instagram"></i></a>
+
+    </div>
+  </div>
+</body>
+</html>
